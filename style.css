@@ -1,0 +1,165 @@
+/* General Styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  padding: 20px;
+  margin: 0;
+}
+
+div {
+  max-width: 600px;
+  margin: 0 auto;
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+h1 {
+  color: #333;
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2.5em;
+}
+
+/* Input and Button Styles */
+#task-input {
+  width: 70%;
+  padding: 12px;
+  font-size: 16px;
+  border: 2px solid #ddd;
+  border-radius: 5px;
+  margin-right: 10px;
+  transition: border-color 0.3s;
+  box-sizing: border-box;
+}
+
+#task-input:focus {
+  outline: none;
+  border-color: #667eea;
+}
+
+#add-btn {
+  width: 25%;
+  padding: 12px;
+  font-size: 16px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+#add-btn:hover {
+  background: #5568d3;
+}
+
+/* Task Container */
+.task-container {
+  margin-top: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+/* Task Card Styles */
+.task-card {
+  background: #f9f9f9;
+  border-left: 5px solid #667eea;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+}
+
+.task-card:hover {
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  transform: translateY(-2px);
+}
+
+.task-card.completed {
+  background: #e8f5e9;
+  border-left-color: #4caf50;
+  opacity: 0.8;
+}
+
+.task-card.pending {
+  background: #fff3e0;
+  border-left-color: #ff9800;
+}
+
+.task-title {
+  font-size: 18px;
+  font-weight: bold;
+  color: #333;
+  margin-bottom: 10px;
+}
+
+.task-card.completed .task-title {
+  text-decoration: line-through;
+  color: #666;
+}
+
+.task-status {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 15px;
+}
+
+.task-status span {
+  font-weight: bold;
+  color: #667eea;
+}
+
+.task-card.completed .task-status span {
+  color: #4caf50;
+}
+
+.task-card.pending .task-status span {
+  color: #ff9800;
+}
+
+/* Task Button */
+.task-btn {
+  width: 100%;
+  padding: 10px;
+  background: #667eea;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: background 0.3s;
+  margin-top: 10px;
+}
+
+.task-btn:hover {
+  background: #5568d3;
+}
+
+.task-card.completed .task-btn {
+  background: #4caf50;
+}
+
+.task-card.completed .task-btn:hover {
+  background: #45a049;
+}
+
+/* Delete Button Style */
+.delete-btn {
+  background: #f44336 !important;
+  margin-top: 5px;
+}
+
+.delete-btn:hover {
+  background: #da190b !important;
+}
+
+/* Task Actions Container */
+.task-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
